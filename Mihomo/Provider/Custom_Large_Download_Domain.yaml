@@ -95,6 +95,9 @@ payload:
   # Hugging Face model and dataset storage/CDN
   - '+.hf.co'
 
+  # AI / OpenAI static assets
+  - 'persistent.oaistatic.com'
+
   # GPU / AI SDK and drivers
   - '+.download.nvidia.com'
   - '+.repo.radeon.com'
