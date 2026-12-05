@@ -124,6 +124,7 @@ payload:
   - '+.dl.sourceforge.net'
 
   # File hosting / large downloads
+  - 'storage.googleapis.com'
   - '+.workupload.com'
   - '+.gofile.io'
   - '+.pixeldrain.com'
