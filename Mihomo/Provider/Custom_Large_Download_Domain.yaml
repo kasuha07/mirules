@@ -111,9 +111,6 @@ payload:
   - '+.rpm.releases.hashicorp.com'
 
   # Developer tools and release downloads
-  - 'release.*'
-  - 'releases.*'
-  - 'download.kettu.sh'
   - '+.download.jetbrains.com'
   - '+.download-cdn.jetbrains.com'
   - '+.update.code.visualstudio.com'
