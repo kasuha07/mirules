@@ -34,13 +34,6 @@ rule-providers:
     url: "https://api.asailor.org/Custom_OpenClash_Rules/main/rule/Steam_CDN_Classical.yaml"
     interval: 2880
 
-  custom_large_download_classical:
-    type: http
-    behavior: classical
-    format: yaml
-    url: "https://testingcf.jsdelivr.net/gh/kasuha07/mirules@main/Mihomo/Provider/Custom_Large_Download_Classical.yaml"
-    interval: 28800
-
   custom_large_download_domain:
     type: http
     behavior: domain
@@ -343,7 +336,7 @@ rules:
   - "GEOSITE,telegram,📦 大流量下载"
   - "GEOSITE,category-communication,🌐 社交媒体"
   - "GEOSITE,category-social-media-!cn,🌐 社交媒体"
-  - "RULE-SET,custom_large_download_classical,📦 大流量下载"
+  - "DOMAIN-KEYWORD,download,📦 大流量下载"
   - "RULE-SET,custom_large_download_domain,📦 大流量下载"
   - "RULE-SET,ai_global,🤖 AI服务"
   - "GEOSITE,steam,🎮 Steam"
