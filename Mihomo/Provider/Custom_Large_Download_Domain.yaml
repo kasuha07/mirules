@@ -1,4 +1,12 @@
 payload:
+  - 'download.*'
+  - 'download.*.*'
+  - 'downloads.*'
+  - 'downloads.*.*'
+  - 'release.*'
+  - 'release.*.*'
+  - 'releases.*'
+  - 'releases.*.*'
   # GitHub large downloads (include github.com for HTTPS clone/fetch; exclude api.github.com)
   - 'github.com'
   - '+.raw.githubusercontent.com'
