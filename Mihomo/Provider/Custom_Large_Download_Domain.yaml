@@ -111,6 +111,7 @@ payload:
   - '+.rpm.releases.hashicorp.com'
 
   # Developer tools and release downloads
+  - 'release.*'
   - 'releases.*'
   - '+.download.jetbrains.com'
   - '+.download-cdn.jetbrains.com'

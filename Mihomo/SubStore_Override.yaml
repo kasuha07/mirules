@@ -337,7 +337,6 @@ rules:
   - "GEOSITE,category-communication,🌐 社交媒体"
   - "GEOSITE,category-social-media-!cn,🌐 社交媒体"
   - "DOMAIN-KEYWORD,download,📦 大流量下载"
-  - "DOMAIN-REGEX,^release\\.,📦 大流量下载"
   - "RULE-SET,custom_large_download_domain,📦 大流量下载"
   - "RULE-SET,ai_global,🤖 AI服务"
   - "GEOSITE,steam,🎮 Steam"
